@@ -1,0 +1,17 @@
+{
+  "name": "student-lms",
+  "version": "1.0.0",
+  "description": "Student LMS REST API - Distributed Systems",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "AS131649",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.1.0",
+    "sequelize": "^6.37.7",
+    "sqlite3": "^5.1.7"
+  }
+}
