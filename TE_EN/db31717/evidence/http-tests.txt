@@ -1,0 +1,61 @@
+
+> test
+> node --test test/*.test.js
+
+GET / 200
+✔ Week 1: Express returns a JSON greeting (107.010917ms)
+✔ Week 3: client reads the student record over HTTP (9.11825ms)
+POST /student 400
+POST /student 201
+POST /student 409
+GET /students 200
+PUT /student/1 200
+GET /student/1 200
+POST /course 400
+POST /course 201
+POST /course 409
+GET /courses 200
+PUT /course/1 200
+GET /course/1 200
+POST /enroll 400
+POST /enroll 404
+POST /enroll 201
+POST /enroll 409
+GET /enrollments 200
+GET /enrollments/student/1 200
+GET /enrollments/course/1 200
+DELETE /enrollment/1 204
+DELETE /student/1 204
+GET /student/1 404
+DELETE /course/1 204
+GET /course/1 404
+POST /enroll 503
+✔ Week 7: CRUD, enrollment validation and unavailable dependencies (384.670917ms)
+POST /register 401
+GET /services 200
+GET /discover/student-service 200
+GET /discover/missing 404
+POST /api/auth/login 401
+POST /api/auth/login 200
+GET /api/students/students 401
+GET /api/students/students 401
+GET /api/students/students 200
+GET /api/courses/courses 401
+GET /api/courses/courses 401
+GET /api/courses/courses 200
+GET /api/enrollments/enrollments 401
+GET /api/enrollments/enrollments 401
+GET /api/enrollments/enrollments 200
+POST /api/students/student 201
+POST /api/courses/course 201
+POST /api/enrollments/enroll 201
+GET /api/students/students 503
+✔ Security: discovery, login, protected routes and gateway failure handling (711.093791ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1277.330042
