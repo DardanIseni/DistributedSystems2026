@@ -1,0 +1,16 @@
+{
+  "name": "db31717-practicals",
+  "private": true,
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "week3": "node week3/httpServer.js",
+    "client": "node week3/httpClient.js",
+    "week7": "node start.js",
+    "start": "node start.js secure",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3"
+  }
+}
